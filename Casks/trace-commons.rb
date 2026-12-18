@@ -1,6 +1,6 @@
 cask "trace-commons" do
-  version "1.0.40"
-  sha256 "71eed2382ccf94ada515c5a1abd8b5f35a95c934b3a473c2b0d923dbc59ebd30"
+  version "1.0.41"
+  sha256 "8e75baee8958789d20dd2e5fb417db39f2def3d8a0256d49d767ca223ad31834"
 
   url "https://github.com/TraceCommons/trace-commons/releases/download/app-v#{version}/Gateway-#{version}.dmg"
   name "Near.ai"
