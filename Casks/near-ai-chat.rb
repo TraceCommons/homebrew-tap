@@ -1,6 +1,6 @@
 cask "near-ai-chat" do
-  version "1.0.45"
-  sha256 "013db49b89730cbdb19a0680d1c32d65477c95562b0e28fe4f7990854827aaab"
+  version "1.0.46"
+  sha256 "137d0a7a1a94eb614841444a4ad32b32dcf6743eb406163508655d5b9b071d00"
 
   url "https://github.com/TraceCommons/trace-commons/releases/download/app-v#{version}/NEAR-AI-Chat-#{version}.dmg"
   name "NEAR AI Chat"
