@@ -1,17 +1,17 @@
 class TraceCommonsContributor < Formula
   desc "Share coding traces and earn credit, from the command line"
   homepage "https://tracecommons.ai/"
-  version "1.0.9"
+  version "1.0.48"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
       url "https://github.com/TraceCommons/trace-commons/releases/download/contributor-v#{version}/trace-commons-contributor-aarch64-apple-darwin.zip"
-      sha256 "699e53b0c06c3ba62e98d1f7bdb21a06e0796544704411f35eb928508d0785d0"
+      sha256 "591e6600f92e145b9dc1c33b55d6373c074d71346c1e7ade0a3cad10590304ef"
     end
     on_intel do
       url "https://github.com/TraceCommons/trace-commons/releases/download/contributor-v#{version}/trace-commons-contributor-x86_64-apple-darwin.zip"
-      sha256 "33a46fdaa9cd0743acb7cc3ece9520699f952231f4e4e50c606a28329ee59793"
+      sha256 "6bfcdc318a3e5e4ab0e034a2e4a7c02bc88ab0b219c9a2389bc981a3c11aff8b"
     end
   end
 
